@@ -20,6 +20,28 @@ The analysis uses observational data from the SPARC dataset.
 - 31 testing galaxies
 - 80/20 galaxy-level train-test split
 
+### How to Run
+
+#### 1. Download the Dataset
+
+Download both original SPARC data files:
+
+- [SPARC_Lelli2016c.mrt](https://zenodo.org/records/16284118/files/SPARC_Lelli2016c.mrt?download=1)
+- [MassModels_Lelli2016c.mrt](https://zenodo.org/records/16284118/files/MassModels_Lelli2016c.mrt?download=1)
+
+Place both files in the same directory as the Jupyter notebook.
+
+### 2. Install Dependencies
+
+    pip install -r requirements.txt
+
+### 3. Run the Notebook
+
+    jupyter notebook galaxy_rotation_prediction.ipynb
+
+Run all cells sequentially to reproduce the analysis,
+visualizations and model evaluation.
+
 ## Technologies
 
 - Python
