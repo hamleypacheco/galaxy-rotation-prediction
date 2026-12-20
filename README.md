@@ -51,6 +51,24 @@ to prevent data leakage between training and testing sets.
 The regression model reduced mean absolute error by 71.83%
 compared with the training-mean baseline.
 
+## Model Visualizations
+
+### Observed vs. Predicted Rotation Speeds
+
+![Observed vs. Predicted](observed-vs-predicted.png)
+
+The regression model achieved an R² of 0.883 on previously
+unseen galaxies. The red dashed line represents perfect
+predictions.
+
+### Residual Analysis
+
+![Residual Analysis](residuals.png)
+
+The residual distribution shows greater prediction variability
+at higher rotation speeds, suggesting that additional
+relationships may not be fully captured by the linear model.
+
 ## Key Findings
 
 - Observed rotation speeds exceeded calculated speeds by
